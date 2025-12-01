@@ -30,11 +30,11 @@ Email :- shubhamkumarsingh7091@gmail.com
   </a>
 
   
-<img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=Shubham4680&show_icons=true&locale=en&layout=compact" alt="Shubham4680" />
+<img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=Shubhamkr468&show_icons=true&locale=en&layout=compact" alt="Shubhamkr468" />
 
-<img align="center" src="https://github-readme-stats.vercel.app/api?username=Shubham4680&show_icons=true&locale=en" alt="Shubham4680" />
+<img align="center" src="https://github-readme-stats.vercel.app/api?username=Shubhamkr4680&show_icons=true&locale=en" alt="Shubhamkr468" />
 
-<img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=Shubham4680&" alt="Shubham4680" />
+<img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=Shubhamkr468&" alt="Shubhamkr468" />
 
 
 
